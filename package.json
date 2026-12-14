@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-updater",
+  "version": "0.1.0",
+  "description": "检查已安装插件（含自身）的最新版本，并在插件页一键更新全部插件。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "update",
+    "updater"
+  ],
+  "license": "MIT",
+  "author": "sharrrkno",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sharrrkno/dsh-plugin-updater.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sharrrkno/dsh-plugin-updater/issues"
+  },
+  "homepage": "https://github.com/sharrrkno/dsh-plugin-updater#readme",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./typert": "./lib/typert.host.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "verifiedAgainst": "0.3.0-rc.1",
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

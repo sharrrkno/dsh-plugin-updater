@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dshPluginUpdaterArrow" x1="18" y1="6" x2="18" y2="21" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9CC0FF"/>
+      <stop offset="1" stop-color="#5F7BF0"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 6.6V19.4" stroke="url(#dshPluginUpdaterArrow)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13.2 14.8 18 19.9l4.8-5.1" stroke="url(#dshPluginUpdaterArrow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M9.8 24.4V26c0 2 1.6 3.6 3.6 3.6h9.2c2 0 3.6-1.6 3.6-3.6v-1.6" stroke="#8492B0" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+# dsh-plugin-updater — one host row: the service that reads installed bundles and
+# drives their updates. The browser half registers a tab on the Plugins page and
+# talks to this row over the package's own typert contract.
+- insert:
+    - id: plugin-updater
+      name: dsh-plugin-updater

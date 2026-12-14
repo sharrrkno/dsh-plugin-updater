@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin updater",
+    "description": "Check every installed plugin, including this one, for newer versions and update them in one click."
+  }
+}
